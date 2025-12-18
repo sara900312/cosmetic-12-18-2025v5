@@ -1,0 +1,618 @@
+/* Coupon Input Wrapper */
+.coupon-input-wrapper {
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Coupon Trigger Button */
+.coupon-trigger-button {
+  width: 100%;
+  padding: 1rem;
+  background: linear-gradient(135deg, #fff5f7 0%, #fffbf0 100%);
+  border: 2px solid #ffe4f0;
+  border-radius: 12px;
+  font-weight: 600;
+  color: #d94d8a;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.coupon-trigger-button:hover {
+  background: linear-gradient(135deg, #ffe4f0 0%, #fff0f5 100%);
+  border-color: #ffc0e0;
+  box-shadow: 0 4px 12px rgba(255, 105, 180, 0.15);
+  transform: translateY(-2px);
+}
+
+.coupon-trigger-button:active {
+  transform: translateY(0);
+}
+
+.coupon-trigger-icon {
+  width: 20px;
+  height: 20px;
+  color: #ff69b4;
+}
+
+.coupon-trigger-chevron {
+  width: 16px;
+  height: 16px;
+  margin-left: auto;
+  transition: transform 0.3s ease;
+  color: #ff69b4;
+}
+
+/* Coupon Input Container Wrapper */
+.coupon-input-container-wrapper {
+  overflow: hidden;
+}
+
+/* Coupon Input Close Button */
+.coupon-input-close-button {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: rgba(255, 105, 180, 0.1);
+  border: none;
+  color: #ff69b4;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.coupon-input-close-button:hover {
+  background-color: rgba(255, 105, 180, 0.2);
+  transform: rotate(90deg);
+}
+
+.coupon-input-close-button:active {
+  transform: rotate(90deg) scale(0.95);
+}
+
+/* Expired Coupon Container */
+.coupon-expired-container {
+  background: linear-gradient(135deg, #fee 0%, #fef0f0 100%);
+  border: 2px solid #fcc;
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: 0 4px 12px rgba(220, 38, 38, 0.1);
+  animation: slideUp 0.3s ease-out;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.coupon-expired-content {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: 1;
+}
+
+.coupon-expired-icon {
+  width: 24px;
+  height: 24px;
+  color: #dc2626;
+  flex-shrink: 0;
+}
+
+.coupon-expired-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #7f1d1d;
+  margin-bottom: 0.25rem;
+}
+
+.coupon-expired-message {
+  font-size: 0.85rem;
+  color: #991b1b;
+  font-weight: 500;
+}
+
+.coupon-expired-dismiss-button {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: rgba(220, 38, 38, 0.15);
+  border: none;
+  color: #dc2626;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.coupon-expired-dismiss-button:hover {
+  background-color: rgba(220, 38, 38, 0.25);
+  transform: rotate(90deg);
+}
+
+/* Coupon Input Container */
+.coupon-input-container {
+  position: relative;
+  background: linear-gradient(135deg, #fff5f7 0%, #fffbf0 100%);
+  border: 2px solid #ffe4f0;
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: 0 4px 12px rgba(255, 105, 180, 0.08);
+  transition: all 0.3s ease;
+  padding-top: 3.5rem;
+}
+
+.coupon-input-container:hover {
+  box-shadow: 0 6px 20px rgba(255, 105, 180, 0.12);
+  border-color: #ffc0e0;
+}
+
+/* Input Label */
+.coupon-input-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  color: #d94d8a;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.coupon-icon {
+  width: 20px;
+  height: 20px;
+  color: #ff69b4;
+}
+
+/* Input Group */
+.coupon-input-group {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.coupon-input-field {
+  flex: 1;
+  padding: 0.875rem 1rem;
+  border: 2px solid #ffe4f0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-align: center;
+  background-color: white;
+  color: #333;
+  transition: all 0.3s ease;
+  font-family: 'Courier New', monospace;
+}
+
+.coupon-input-field:focus {
+  outline: none;
+  border-color: #ff69b4;
+  box-shadow: 0 0 0 3px rgba(255, 105, 180, 0.1);
+  background-color: #fffbfc;
+}
+
+.coupon-input-field::placeholder {
+  color: #ccc;
+  font-weight: 400;
+}
+
+.coupon-input-field:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Apply Button */
+.coupon-apply-button {
+  padding: 0.875rem 1.5rem;
+  background: linear-gradient(135deg, #ff69b4 0%, #ffa500 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(255, 105, 180, 0.3);
+  white-space: nowrap;
+}
+
+.coupon-apply-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 105, 180, 0.4);
+}
+
+.coupon-apply-button:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(255, 105, 180, 0.3);
+}
+
+.coupon-apply-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.button-icon {
+  width: 18px;
+  height: 18px;
+}
+
+/* Loading spinner */
+.loading-spinner {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Messages */
+.coupon-message {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.error-message {
+  background-color: #fee;
+  color: #c33;
+  border: 1px solid #fcc;
+}
+
+.success-message {
+  background-color: #efe;
+  color: #3c3;
+  border: 1px solid #cfc;
+}
+
+.message-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+/* Applied Coupon Container */
+.coupon-applied-container {
+  background: linear-gradient(135deg, #f0fff4 0%, #f0faf8 100%);
+  border: 2px solid #4ade80;
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: 0 4px 12px rgba(74, 222, 128, 0.15);
+  animation: slideUp 0.4s ease-out;
+}
+
+/* Applied Header */
+.coupon-applied-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  gap: 1rem;
+}
+
+.coupon-applied-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.coupon-applied-icon {
+  width: 24px;
+  height: 24px;
+  color: #22c55e;
+  flex-shrink: 0;
+}
+
+.coupon-applied-code {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #166534;
+  letter-spacing: 0.05em;
+  font-family: 'Courier New', monospace;
+}
+
+.coupon-applied-label {
+  font-size: 0.85rem;
+  color: #4ade80;
+  font-weight: 500;
+}
+
+.coupon-remove-button {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: rgba(220, 38, 38, 0.1);
+  border: none;
+  color: #dc2626;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.coupon-remove-button:hover {
+  background-color: rgba(220, 38, 38, 0.2);
+  transform: rotate(90deg);
+}
+
+/* Coupon Status Indicator (Locked/Used State) */
+.coupon-status-indicator {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: rgba(34, 197, 94, 0.1);
+  padding: 0.5rem 0.75rem;
+  border-radius: 20px;
+  flex-shrink: 0;
+}
+
+.coupon-lock-icon {
+  font-size: 1.1rem;
+}
+
+.coupon-status-text {
+  font-size: 0.85rem;
+  color: #166534;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+/* Discount Display */
+.coupon-discount-display {
+  background-color: white;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #e0f2fe;
+}
+
+.discount-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  font-size: 0.95rem;
+}
+
+.discount-label {
+  color: #666;
+  font-weight: 500;
+}
+
+.discount-value {
+  color: #22c55e;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.discount-row.final-price {
+  padding-top: 0.75rem;
+  border-top: 1px solid #e0f2fe;
+  font-size: 1rem;
+}
+
+.discount-row.final-price .discount-label {
+  color: #166534;
+  font-weight: 600;
+}
+
+.discount-row.final-price .discount-value {
+  color: #166534;
+  font-size: 1.2rem;
+}
+
+/* Timer Container */
+.coupon-timer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.timer-progress-bar {
+  width: 100%;
+  height: 8px;
+  background-color: rgba(4, 120, 87, 0.15);
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
+  position: relative;
+}
+
+.timer-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #10b981 0%, #059669 50%, #047857 100%);
+  transition: width 1s linear;
+  border-radius: 4px;
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.4);
+  position: relative;
+}
+
+@keyframes timerPulse {
+  0%, 100% {
+    box-shadow: 0 0 8px rgba(16, 185, 129, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 12px rgba(16, 185, 129, 0.6);
+  }
+}
+
+.timer-progress-fill {
+  animation: timerPulse 2s ease-in-out infinite;
+}
+
+.timer-text {
+  text-align: center;
+  font-size: 0.875rem;
+  color: #047857;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.timer-value {
+  font-weight: 800;
+  color: #047857;
+  font-family: 'Courier New', monospace;
+  font-size: 1rem;
+  display: inline-block;
+  min-width: 48px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 640px) {
+  .coupon-input-wrapper {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .coupon-trigger-button {
+    padding: 0.875rem;
+    font-size: 0.9rem;
+  }
+
+  .coupon-trigger-icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .coupon-trigger-chevron {
+    width: 14px;
+    height: 14px;
+  }
+
+  .coupon-input-container {
+    padding: 1rem;
+    padding-top: 3rem;
+    border-radius: 10px;
+  }
+
+  .coupon-input-close-button {
+    width: 28px;
+    height: 28px;
+    top: 0.75rem;
+    right: 0.75rem;
+  }
+
+  .coupon-input-group {
+    gap: 0.5rem;
+    flex-direction: column;
+  }
+
+  .coupon-apply-button {
+    width: 100%;
+    justify-content: center;
+    padding: 0.875rem 1rem;
+  }
+
+  .coupon-input-field {
+    width: 100%;
+    padding: 0.875rem;
+  }
+
+  .coupon-applied-container {
+    padding: 1rem;
+  }
+
+  .coupon-applied-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .coupon-status-indicator {
+    margin-top: 0.75rem;
+  }
+
+  .coupon-applied-info {
+    gap: 0.5rem;
+  }
+
+  .coupon-applied-code {
+    font-size: 1rem;
+  }
+
+  .coupon-input-label {
+    font-size: 0.9rem;
+  }
+
+  .coupon-message {
+    font-size: 0.85rem;
+    padding: 0.75rem 0.875rem;
+  }
+
+  .coupon-expired-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 1rem;
+  }
+
+  .coupon-expired-dismiss-button {
+    position: absolute;
+    right: 1rem;
+    top: 1rem;
+  }
+}
+
+/* Tablet */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .coupon-input-group {
+    gap: 0.625rem;
+  }
+
+  .coupon-apply-button {
+    padding: 0.875rem 1.25rem;
+  }
+}
